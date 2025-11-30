@@ -1,0 +1,196 @@
+﻿#EXTM3U url-tvg="https://www.open-epg.com/files/japan1.xml"
+
+#EXTINF:-1 tvg-name=NHK東京　教育.jp tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/NHK%E7%B7%8F%E5%90%88%E3%83%AD%E3%82%B42020-.png",NHK G
+https://nl.utako.moe/NHK_G/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name=NHK東京　総合.jp tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/aa/NHKE%E3%83%86%E3%83%AC%E3%83%AD%E3%82%B42020-.png",NHK E
+https://nl.utako.moe/NHK_E/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="Gaki no Tsukai" ,Gaki no Tsukai
+https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
+#EXTINF:-1 tvg-name=日本テレビ.jp tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Nippon_TV_logo_2014.svg/2560px-Nippon_TV_logo_2014.svg.png",Nippon TV
+https://nl.utako.moe/Nippon_TV/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name=テレビ朝日.jp tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/TV_Asahi_Logo.svg/2560px-TV_Asahi_Logo.svg.png",TV Asahi
+https://nl.utako.moe/TV_Asahi/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name=TBS.jp tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Tokyo_Broadcasting_System_logo_2020.svg/2560px-Tokyo_Broadcasting_System_logo_2020.svg.png",TBS 
+https://nl.utako.moe/TBS/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name=テレビ東京.jp tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/TV_Tokyo_logo_2023.svg/2560px-TV_Tokyo_logo_2023.svg.png",TV Tokyo
+https://nl.utako.moe/TV_Tokyo/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name=フジテレビ.jp tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/6/65/Fuji_TV_Logo.svg/1049px-Fuji_TV_Logo.svg.png",Fuji TV
+https://nl.utako.moe/Fuji_TV/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name=TOKYO　MX.jp tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/2560px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png",TOKYO MX1
+https://nl.utako.moe/Tokyo_MX1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name=TOKYO　MX2.jp tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tokyo_metropolitan_television_logo_%28rainbow%29.svg/2560px-Tokyo_metropolitan_television_logo_%28rainbow%29.svg.png",TOKYO MX2
+https://nl.utako.moe/Tokyo_MX2/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="KBS",KBS
+https://nl.utako.moe/kbs/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="TV Osaka",TV Osaka
+https://nl.utako.moe/tvo/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="Toei Channel",Toei Channel
+https://nl00.utako.moe/toei/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="wowow_prime" tvg-logo="https://www.lyngsat.com/logo/tv/ww/wowow_cinema.png",WOWOW Prime
+https://nl00.utako.moe/wprime/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="wowow_cinema" tvg-logo="https://www.lyngsat.com/logo/tv/ww/wowow_cinema.png",WOWOW Cinema
+https://nl00.utako.moe/wcinema/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="wowow_live" tvg-logo="https://www.lyngsat.com/logo/tv/ww/wowow_live.png",WOWOW Live
+https://nl00.utako.moe/wlive/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="bs10_star_channel" tvg-logo="https://www.lyngsat.com/logo/tv/bb/bs-10-star-channel-jp.png",BS 10 Star Channel
+https://mt01.utako.moe/bs10_star/index.m3u8
+#EXTINF:-1 tvg-id="js1" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/69/jsports1_logo.jpg",JSport 1
+https://nl00.utako.moe/js1/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="js2" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/70/jsports2_logo.jpg",JSport 2
+https://nl00.utako.moe/js2/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="js3" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/71/jsports3_logo.jpg",JSport 3
+https://nl00.utako.moe/js3/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="js4" tvg-logo="https://www.starcat.co.jp/ch/upload/channel/74/jsports4_logo.jpg",JSport 4
+https://nl00.utako.moe/js4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="animax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Animax.svg/1920px-Animax.svg.png",Animax
+https://nl00.utako.moe/Animax/tracks-v1a1/mono.ts.m3u8
+
+
+#EXTINF:-1 tvg-id="La1.TV" tvg-logo="https://pbs.twimg.com/profile_images/899385012801470464/akSvNCqE_200x200.jpg" tvg-name="La 1",La 1
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5832.ts
+#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" tvg-name="La 2",La 2
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5833.ts
+#EXTINF:-1 tvg-name="Antena 3" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/antena-3-es.png",Antena 3
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5847.ts
+#EXTINF:-1 tvg-name=Cuatro tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/cuatro-es.png",Cuatro
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5815.ts
+#EXTINF:-1 tvg-name=Telecinco tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/telecinco-es.png",Telecinco
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5816.ts
+#EXTINF:-1 tvg-name="La Sexta" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/spain/lasexta-es.png",La Sexta
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5834.ts
+#EXTINF:-1 tvg-name=NEOX tvg-logo="https://i.imgur.com/D1pUrGC.png",NEOX
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5850.ts
+#EXTINF:-1 tvg-name="Nova" tvg-logo="https://i.imgur.com/Vx1F4o5.png", Nova
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5932.ts
+#EXTINF:-1 tvg-name="ParamountNetwork.es" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Paramount_Network.svg/512px-Paramount_Network.svg.png", Paramount Network
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/5935.ts
+#EXTINF:-1 tvg-name="BOING" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18J9zWxae9ZuRC2OMnHAm8lc5nvMeZUvg%2BStmllhLNg1%2F3Ze1REZAjM",BOING
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/6386.ts
+
+
+#EXTINF:-1 tvg-name="DAZN F1" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-sports-f1-uk.png",DAZN F1
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/6291.ts
+
+#EXTINF:-1 tvg-name="SkySp F1.uk" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-sports-f1-uk.png",Sky Sports F1
+http://cord-cutter.net:8080/k4Svp2/645504/53704
+
+#EXTINF:-1 tvg-name="Eurosport" tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/sky-sports-f1-uk.png",Eurosport
+http://185.189.225.157/EuroSport1/index.m3u8
+#EXTINF:-1 tvg-name=BBC NEWS tvg-logo="https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/bbc-news-uk.png",BBC NEWS
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+
+#EXTINF:-1 tvg-name="FailArmy" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/e481c9fa-07c8-4345-8638-47527a0b807b-width200-quality90.jpeg",Fail Army
+https://bd93cfed.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZhaWxBcm15X0hMUw/playlist.m3u8
+
+#EXTINF:-1 tvg-name=Bob Ross Channel tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2024.svg/1064px-Pluto_TV_logo_2024.svg.png?20240209145704",Bob Ross Channel
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5f36d726234ce10007784f2a/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c25c1-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=67b3f09b-b46d-493c-a79b-5e9dd0300954
+#EXTINF:-1 tvg-name=TOP GEAR tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Pluto_TV_logo_2024.svg/1064px-Pluto_TV_logo_2024.svg.png?20240209145704",TOP GEAR TV
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/636adc255bcf470007d6e0e2/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2c73e5-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=53184ebc-5f69-44c0-bf0c-94707d648913
+
+
+#EXTINF:-1 tvg-id="" tvg-name="✶⋆✶ LALIGA+ ✶⋆✶" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2FEmgLi5ZK%2FiBdYvr%2FiCsy1c8q3xH%2FUoX%2B8SjQe6k606mTLU4gGVQ4b" group-title="EU | SPAIN SPORTS",✶⋆✶ LALIGA+ ✶⋆✶
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012117.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 01 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19UcuUp75sZr1E%2FWs3FRuR3DD%2B%2B7V4Z9o8w%2FKBZtq3mpI%2BqbqbQR4ZN" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 01 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012118.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 02 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19%2FZw9YjaKoxiITi9DRPO03OyEJTmL68Wlmq1fe3X%2FNMDTN0tr8iYtj" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 02 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012119.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 03 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BNVGeRGirQP3H2xY4SIB%2FftDmBQk80sQKHP0SRwAovJkjW2TUPp5zs" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 03 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012120.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 04 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19kbCqZlnmb7fZY36N3H0xWx42PorXajm9A6lS81%2FYShQJ4nrWEvGAr" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 04 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012121.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 05 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18ZXyoH%2B0X0xOkISHVh3oqC0PHBywWnmJ6mP82D%2B86mrBmhVOuVD022" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 05 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012122.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 06 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19nHyPjh18sTgv2gxmQCEz1dmFLwx63hGPIXrWXJVxVokhvEOeuW80G" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 06 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012123.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 07 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2Fx1uWmdcHFG2zAsDuyNefGYes6wRmS4OPsUP3smsqpODCIlQqSueMp" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 07 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012124.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 08 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18ljfFOjs2zp4V7zNMk0C38OZS721UJUwXK5YYWp5xs3zCagZHAFV%2Be" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 08 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012125.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 09 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BFsbjjUrDERNRL5ELpXw61yG0EXKhUc%2F3OIRGkfADElSWgOpjKZAla" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 09 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012126.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 10 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BO5vLxuYHXFWoipUCnTP2riq5V%2BjHPQkfFeWRW1FcTe79mNvSvTsMg" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 10 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012127.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 11 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BMHic5LIl6Cd1BzPGgwC1Ger6o6Cn4sIaIvuS7K%2BFmQtfs3qTGarkl" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 11 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012128.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 12 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BGZtv8BYwCtwFQUI2aSsoQaEWgolrnnutwVpRUrW8v1ziv6%2BUIb0sM" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 12 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012129.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 13 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18E8hDl9vjBvDpkQdTlJlWf3bPhlU%2BYYPR129i%2BAp%2FwSkkcuPAXnlde" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 13 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012130.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 14 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19bAqVG3WfTh5zhb7DBsUfpntxNdD44mLpE4w%2FKvH%2BoxhNP9Ji4zZX5" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 14 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012131.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 15 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BmiasXA%2F6Dgzoif9ZeHfxbSMzNUFAvO9TGshGpyG3OGNIlHtAQTyg4" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 15 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012132.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 16 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2Fj1O0ilBMBIgW83qOyRmGoOVt06gFV0fx%2BRSCyU22gklBdgAT85oBQ" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 16 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012133.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 17 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BiUmQEjo244svIkq4e%2BeS4rTmEx0fCSgU%2BV4McvuslaeHCy%2FWWSwex" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 17 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012134.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 18 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18qUGeOdAaoCvAiwm4NekdUB5plCfE1E60x65KUzJszirajD5Xu2AZW" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 18 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012135.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 19 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1857p%2FevzMr37iletFFHM2VJWMM1IsBEHpU%2BJU61e2FoQrMLcxvm1aC" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 19 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012136.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 20 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BpzJlg9Mh%2BZm%2BgsAIRHJfC8nUiOl9zSpnE2Z6oGKCw47EK7EAWZjwa" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 20 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012137.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 21 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19vRptvJ36qFNrbCPa%2BT03211hAfhOCq6MAiYLKFfGc8LsO5JLkuWxZ" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 21 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012138.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 22 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19cBwobJUGpfRCwVlc%2F4yd9TfBJYt5KZQyEddXbB52dIpL0bhWVmw3Z" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 22 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012139.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 23 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19HcDkhrJj3IhPYOdrqHPC4F0l7vlu5axt%2FBPx6ZnXk854G8f2E5vCp" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 23 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012140.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 24 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BuQs3gBu0FlHBCazKrvQFyhL3oHqTNxZAsXgNfO8zB7%2BqQ8Ej3ckGy" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 24 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012141.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 25 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX194vUJenn97Nip39hYf8HcQOay%2F6qdX0e%2BW9XFtrndc3NVzSSC5Yqd8" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 25 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012142.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 26 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18I7scpf2DZqBw8FDiMZs2B1geAUgSviJkeRNcoLaJcZeFtfeSJf0u8" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 26 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012143.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 27 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19fu7XBSUfbmVXqqyBQQA51bxf9FpEo853Xh9dfAlBBhZ7Npzusjuu2" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 27 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012144.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 28 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2F3MaeFvCXCkv8xcWKiLAkb0RjXjoSncIYVl8mKUlFsOgxylqDYzKZq" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 28 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012145.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 29 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18DwbLUU2IMOJujqmrRLxzfiMOQDJQM5hQxOURQgC206cnFDS2l7cSh" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 29 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012146.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 30 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2B12c9XANjy51bMl4cZ8rXnIkXVOH1duElCY95WJeFDNUfhob4wZkUa" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 30 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012147.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 31 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2FL2yFtIx%2Bs6%2BH6H%2B%2BCVBvQP%2BnMv%2FtXY%2Fj9EGQ51mmFpkh1YXyErYvP" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 31 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012148.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 32 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2FY2coQnmJcRC6e0pDfZ3eIAlKQelSQR2MXNBvcHyTiVjoad8oQB8mK" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 32 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012149.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 33 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18yEWye2bCaRaU6BzsZh0cRM1gvpgqWRsg09KhXFD4bVzA60MXDDC7V" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 33 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012150.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 34 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2Fbgkancby2O9szAdWROS6xalT2ZycH5vClUutKAwxPQeNkNNXcG2jf" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 34 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012151.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 35 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19lO1vU7t8h0ZkzJNvUt2xP%2BqoECSEhkkV8qX1cZ3ZhJFUDuB%2FOzGom" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 35 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012152.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 36 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19uQGKEc5btZguJ2fJ0dPNsZxZpCJTLtukvVMy61y%2BTjrE9WzvbdDsP" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 36 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012153.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 37 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2FCEqcIhNCww20Yf7eLx931UfQw%2FkRtnqHMUQqwlutOwPqPB8ovZuEo" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 37 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012154.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 38 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18gT%2Ft%2F%2FHwm%2F%2BgtLT9vS1tIS%2FQSYmLuoQhWERhEfo4QPqaNwsMIPjGc" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 38 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012155.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 39 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19YYGgwD3XO7pHDXzNLOuSbiT41G%2Ftm0ZkLrMxBQ6nSpQFru%2B%2BibXjX" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 39 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012156.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 40 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BAqsmh6PyJJqfIPXKWvZfwsFF%2F8Ru6Q5SuDrM%2B4EM48y5SDc2AIQsL" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 40 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012157.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 41 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BbYn5oXf8Tl7JuMZRybpr3XMuRjk7DQzGeBRZuHXERVwkdTeJjNqLr" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 41 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012158.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 42 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19S0k2y0csbzsJx1q%2BrhWV%2Fh6rhHrhXorktw2sz%2FxdWMnLEQ5kWQxvt" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 42 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012159.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 43 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2Fxf9TvxJHfnyxkHeqKsT9excpdp5G7K4w1Y5rB9qVgz7I1hhJyUBsw" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 43 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012160.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 44 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2F6l7GJivkHcrfOE7Jq%2Fsu6AH9qOc76AaZ6qciQ43bCYeRKtLCCARhM" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 44 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012161.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 45 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX19oC5oIk3u5elF%2FxRut87ZMTkbJlwdi%2B25FXdKCiqocRwzXSomHNtgM" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 45 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012162.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 46 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BYsTokpCriTuI3VseVAjZ829NpXBHCys0UxB4BA57VI4TRXnt%2BOt6y" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 46 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012163.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 47 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX18HQ04L6MG971e%2BIXaqa3ROvNPpgHQoSj%2BzjaXXcMGoA2beTQnI3TVf" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 47 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012164.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 48 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2FzefuOjlPkXUfrCET3VADgmFQk7z3cpGNfHb3mtHAjiQI2fhDph48I" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 48 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012165.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 49 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2Bz69zvq2q8I87j%2FLfGCGsNOcQEnpRMd0yKqMoTYyJB9ktjP1g%2BqOW1" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 49 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012166.ts
+#EXTINF:-1 tvg-id="" tvg-name="ES| LALIGA+ 50 [EVENT ONLY]" tvg-logo="https://argontv.nl/api/v1/channel-logo?k=U2FsdGVkX1%2BLTSoHyRJ0cAq0gduH9A8GnLu%2F3yZlWNMFo3dkl%2FPeLm%2FZP66Uw98k" group-title="EU | SPAIN SPORTS",ES| LALIGA+ 50 [EVENT ONLY]
+http://freeiptv.ottc.xyz:80/live/638315443755/299599309516/64012167.ts
